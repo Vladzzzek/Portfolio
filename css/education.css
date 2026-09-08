@@ -2,10 +2,18 @@
 
 /* Education Page Style Classes */
 .education {
-    display: grid;
-    grid-template-columns: 8rem 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 2rem 1.5rem;
     align-items: start;
+}
+
+.education-article {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 0 1.5rem;
+    align-items: start;
+    padding: 0;
 }
 
 .education-date {

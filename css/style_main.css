@@ -30,11 +30,13 @@ main{
     width: 100%;
     margin: 0 auto;
     padding: 0 2rem;
+    box-sizing: border-box;
 }
 
 h1, h2, h3, h4, h5, h6{
     font-weight: normal;
     font-family: "Plus Jakarta Sans", sans-serif;
+        color: #4f46e5;
 }
 
 h2{
@@ -148,7 +150,8 @@ footer img{
     }
 
     main {
-        padding: 1rem;
+        padding: 1rem 1rem;
+        width: 100%;
     }
 
     .projects {
